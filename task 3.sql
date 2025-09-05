@@ -1,0 +1,19 @@
+-- create schema`task3`
+-- RENAME TABLE `sample - superstore` to  superstore;
+-- select * from superstore; 
+-- ALTER TABLE superstore rename column `Customer Name` to customer_Name;
+-- select customer_name,profit,Discount from superstore where Profit > 500 and discount >0;
+-- select category ,round(sum(sales),2) from superstore group by Category;
+-- alter table superstore rename column `sub-category` to  sub_category;
+-- select sub_category,round(max(sales),0) from superstore group by sub_category;
+-- select customer_name,Sales from superstore order by sales desc;
+-- select category ,sub_category,profit, discount,Sales from superstore where Category ='Technology' and  Sub_Category='phones' order by sales desc;
+-- select city,round(sum(Sales),2) as'total_sales'from superstore group by city order by total_sales desc ;
+-- alter table superstore rename column `Ship Date` to ship_date
+-- select state,city,count(city) from superstore group by state,city order by state,city asc;
+-- select city,max(sales) as 'maximum_sales' from superstore group by city order by maximum_sales desc limit 2;
+-- select city,min(sales) as 'minimum_sales' from superstore group by city order by minimum_sales asc limit 2;
+-- select Category,count(quantity) from superstore group by Category; 
+-- select sub_category,count(Quantity) from superstore group by sub_category order by count(Quantity) asc;
+-- select region,round(sum(sales),2) as 'total_sales'from superstore group by region order by total_sales desc;
+
